@@ -41,7 +41,7 @@ export const useAuthStore = create((set) => ({
     })
 
     try {
-      const response = await axios.post(`${API_URL}/login`, {
+      const response = await axios.post(`${API_URL}/api/login`, {
         username,
         password,
       });
@@ -71,7 +71,7 @@ export const useAuthStore = create((set) => ({
     });
 
     try {
-      const response = await axios.get(`${API_URL}/fetch-user`)
+      const response = await axios.get(`${API_URL}/api/fetch-user`)
       set({ user: response.data.user, fetchingUser: false })
     } catch (error) {
       set({
