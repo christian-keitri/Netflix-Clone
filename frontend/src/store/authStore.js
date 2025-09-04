@@ -90,7 +90,7 @@ export const useAuthStore = create((set) => ({
     })
 
     try {
-      const response = await axios.post(`${API_URL}/logout`);
+      const response = await axios.post(`${API_URL}/api/logout`);
       const { message } = response.data;
       set({
         message,
